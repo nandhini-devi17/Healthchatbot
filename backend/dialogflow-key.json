@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "jobbuddy-473602",
+  "private_key_id": "656cadff7d58072d1c3c22564a3d445a29ec7336",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC2cwd9fagpuLKu\nQMTwn8toZH0J/5pbOZfYUKqjzhNvX7UKh5TotZfYUivIcHO32gWOxfg6XbdQJ03h\nV8YnX4went3WT8rlVVr0Z8BQEVyTQ6iBe34NdjYroljptq/43GsDrx6cHVDdGBZy\nvyTJHLSVUutKRA97kLmQGEH8BR50uDmkK0/l0IWh7hXe+QcmF/qY/i667O/BD/2D\nSI4Ro4KWR4t5D0lnsYIybJiVq5Cv0lR5hfwAFAoWIwboR9vvhO6godkCNudSl50/\nOK+hfuy6ABc89twpCOn89hJmGAPNPLN8nFhJJkimkEBaMzAjWl0/1dYitXnvVoqd\nzLpReeMfAgMBAAECggEAU2B27FDH0CUxNrOvrF0CCjdd8vtFkWnc7ARVLt1mgU+l\n/uVd1gjilv9aNdO59itivc/Xs+iO9Mi5bQD9M5IVCQtFyoIVcT9T/PwK5SxB96SE\nNYP3Y3SBpegfpNKRUXN9TiYxoVs+UIOJArA6QdPl7JWDpCE9SBUnz+NeCCtYszKT\nF0YSh4o+2rvUSfEYjKkKMxeH23YpVdHE0XJkyoMGcydtnZhucZfK8LzFfEoeGJep\n8tOIK/7i0Syaui1GRnfCTY7348z7TczGgcnmlVcLwquxfil6yy43i9cM3S0vITIa\n2WoUN5o53lxg4k9BrRX4dEmaBTLQ3JHAWx52ROh7AQKBgQD/I8qusWdinSpBUlc3\nNro9tiI2xco0YuOPd+8VJnEeKstsO3u6GOL8KtxX/7tss7NxDDqtkxtadLeJjbgC\new0t7MsJy/OgUkzaK+yvMtxXTbfGvmmtUCNuMAgn+kilZPWN/z8GTXlHAbJZGlHM\nmSwu8AwwdeikrjikwDrgP2VyHwKBgQC3EH/L374/UxcnPNk/omxPAiM+g8nXc5oP\nz/mnlOEWL3AqbeaKbmAvXBKwSWwXkUa0DR+4tksVW0GvADQ0l8ysC1GFXas89Z2B\nb9bu5PtBw7r3yHWo+LGgfKGYexE7CsszJy/gClk0bfeKRSPtvrWL63rM466jPzSV\njnZNsUdvAQKBgF0jP7YN5OPG48n8uQHa5JnqhwrfoTUGdHPHIGvkIJ8WmDPmcwA4\nXYQYUV9+Z3kDEJpQEIuUjAO1X9rC9U1Shjkhm+zzmvgHky6BomFCe9US9eeDUyiF\nfKmYtyGA6EwYUtuHNgai+YbGQ8jrJrk9oTdxQcHfCRI011CtK9D405uZAoGAI/D+\nVkW4cXBb1F1S/fZis2RlDQoM39sXfVFE380QIC3yJLJtF/KxubqnBKt1qG7iZclJ\n2BcaSLgg/j3ZAhZnncOfHsMUMqS6ZsZReZfFaNUH6UwXJbSmEy9E/s3yxRfKa2Gf\nOapudye7+Q64Dh5qQG1cL8vn5q8rIM3WlkxfDQECgYEA8LYzrNW7ljXs03aSAqDW\nRV90MsxEUGOLs6K9iHIkofaraixeWiNTN1X+CuWSX8dXg4tgTgD48BM/9pk5/e5N\nq/Fyz3X1s5MgKNS42PRSalgJ4Xg6Oh891d0HUe6cYVoO9SjlO8eGMu1d0zDZfC0v\nLIq+ztRdIcDworJecKgFUSE=\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-server@jobbuddy-473602.iam.gserviceaccount.com",
+  "client_id": "117366428754467070069",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-server%40jobbuddy-473602.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
